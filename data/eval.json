@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-22T10:41:07Z",
+  "generated": "2026-11-29T11:22:12Z",
   "models": {
     "google/gemini-3.5-flash-lite": {
       "at": "2026-11-15T10:13:36Z",
@@ -27,20 +27,20 @@
       "total": 3
     },
     "google/gemini-3.6-flash": {
-      "at": "2026-11-22T10:41:07Z",
+      "at": "2026-11-29T11:22:12Z",
       "passed": 1,
       "tasks": {
         "bugfix": {
           "detail": "OK",
           "pass": true,
           "requests": 10,
-          "secs": 71.3
+          "secs": 87.4
         },
-        "logs": {
-          "detail": "got='' want='search'",
+        "refactor": {
+          "detail": "out='TOTAL 108.00' sig='' leftover=True",
           "pass": false,
-          "requests": 29,
-          "secs": 149.9
+          "requests": 31,
+          "secs": 188.8
         }
       },
       "total": 2
@@ -90,51 +90,51 @@
       "total": 3
     },
     "kilo/kilo-auto/free": {
-      "at": "2026-11-22T10:41:07Z",
+      "at": "2026-11-29T11:22:12Z",
       "passed": 3,
       "tasks": {
         "bugfix": {
           "detail": "OK",
           "pass": true,
-          "requests": 5,
-          "secs": 13.3
+          "requests": 6,
+          "secs": 32.1
         },
         "logs": {
           "detail": "got='search' want='search'",
           "pass": true,
-          "requests": 8,
-          "secs": 16.3
+          "requests": 4,
+          "secs": 5.7
         },
         "refactor": {
           "detail": "out='TOTAL 97.20' sig='KEYWORD_ONLY' leftover=False",
           "pass": true,
           "requests": 5,
-          "secs": 9.4
+          "secs": 16.8
         }
       },
       "total": 3
     },
     "kilo/nvidia/nemotron-3-ultra-550b-a55b:free": {
-      "at": "2026-11-22T10:41:07Z",
+      "at": "2026-11-29T11:22:12Z",
       "passed": 3,
       "tasks": {
         "bugfix": {
           "detail": "OK",
           "pass": true,
-          "requests": 7,
-          "secs": 45.7
+          "requests": 6,
+          "secs": 32.8
         },
         "logs": {
           "detail": "got='search' want='search'",
           "pass": true,
-          "requests": 14,
-          "secs": 57.1
+          "requests": 4,
+          "secs": 13.0
         },
         "refactor": {
           "detail": "out='TOTAL 97.20' sig='KEYWORD_ONLY' leftover=False",
           "pass": true,
           "requests": 8,
-          "secs": 42.3
+          "secs": 41.5
         }
       },
       "total": 3
@@ -215,51 +215,51 @@
       "total": 3
     },
     "nvidia/nvidia/nemotron-3-ultra-550b-a55b": {
-      "at": "2026-11-22T10:41:07Z",
+      "at": "2026-11-29T11:22:12Z",
       "passed": 3,
       "tasks": {
         "bugfix": {
           "detail": "OK",
           "pass": true,
           "requests": 7,
-          "secs": 34.0
+          "secs": 39.5
         },
         "logs": {
           "detail": "got='search' want='search'",
           "pass": true,
-          "requests": 7,
-          "secs": 16.5
+          "requests": 12,
+          "secs": 25.6
         },
         "refactor": {
           "detail": "out='TOTAL 97.20' sig='KEYWORD_ONLY' leftover=False",
           "pass": true,
           "requests": 8,
-          "secs": 29.2
+          "secs": 42.3
         }
       },
       "total": 3
     },
     "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b": {
-      "at": "2026-11-22T10:41:07Z",
-      "passed": 3,
+      "at": "2026-11-29T11:22:12Z",
+      "passed": 2,
       "tasks": {
         "bugfix": {
           "detail": "OK",
           "pass": true,
-          "requests": 28,
-          "secs": 87.2
+          "requests": 7,
+          "secs": 35.9
         },
         "logs": {
-          "detail": "got='search' want='search'",
-          "pass": true,
-          "requests": 5,
-          "secs": 3.8
+          "detail": "got='' want='search'",
+          "pass": false,
+          "requests": 10,
+          "secs": 14.0
         },
         "refactor": {
           "detail": "out='TOTAL 97.20' sig='KEYWORD_ONLY' leftover=False",
           "pass": true,
           "requests": 10,
-          "secs": 29.1
+          "secs": 27.0
         }
       },
       "total": 3
@@ -284,59 +284,59 @@
       "total": 2
     },
     "ovh/DeepSeek-V4.1-Flash-1017": {
-      "at": "2026-11-22T10:41:07Z",
+      "at": "2026-11-29T11:22:12Z",
       "passed": 0,
       "tasks": {
         "bugfix": {
           "detail": "FAILED (failures=6)",
           "pass": false,
           "requests": 22,
-          "secs": 256.4
+          "secs": 256.7
         }
       },
       "total": 1
     },
     "ovh/Qwen3.5-397B-A17B": {
-      "at": "2026-11-22T10:41:07Z",
+      "at": "2026-11-29T11:22:12Z",
       "passed": 0,
       "tasks": {
         "bugfix": {
           "detail": "FAILED (failures=6)",
           "pass": false,
           "requests": 22,
-          "secs": 256.4
+          "secs": 256.8
         }
       },
       "total": 1
     },
     "ovh/Qwen3.6-27B": {
-      "at": "2026-11-22T10:41:07Z",
+      "at": "2026-11-29T11:22:12Z",
       "passed": 0,
       "tasks": {
         "bugfix": {
           "detail": "FAILED (failures=6)",
           "pass": false,
           "requests": 22,
-          "secs": 254.9
+          "secs": 255.0
         }
       },
       "total": 1
     },
     "ovh/Qwen3.8-27B": {
-      "at": "2026-11-22T10:41:07Z",
+      "at": "2026-11-29T11:22:12Z",
       "passed": 0,
       "tasks": {
         "bugfix": {
           "detail": "FAILED (failures=6)",
           "pass": false,
           "requests": 22,
-          "secs": 256.4
+          "secs": 256.7
         }
       },
       "total": 1
     },
     "ovh/gpt-oss-120b": {
-      "at": "2026-11-22T10:41:07Z",
+      "at": "2026-11-29T11:22:12Z",
       "passed": 0,
       "tasks": {
         "bugfix": {
