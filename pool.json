@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-01T17:32:36.688Z",
+  "generated": "2026-12-02T22:51:40.448Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -78,17 +78,6 @@
         ],
         "contextWindow": 200000,
         "maxTokens": 32768
-      },
-      {
-        "id": "particle-ai/particle-1:free",
-        "name": "Particle AI: Particle-1 (free) (Kilo)",
-        "reasoning": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "contextWindow": 1048576,
-        "maxTokens": 65536
       },
       {
         "id": "recursive/flint-v1.0:free",
@@ -214,6 +203,16 @@
         "maxTokens": 32768
       },
       {
+        "id": "Qwen3.5-9B",
+        "name": "Qwen3.5-9B (OVH)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 131072,
+        "maxTokens": 16384
+      },
+      {
         "id": "Qwen3.6-27B",
         "name": "Qwen3.6-27B (OVH)",
         "reasoning": true,
@@ -283,11 +282,6 @@
     ]
   },
   "pool": [
-    {
-      "model": "nvidia/z-ai/glm-5.3-flash",
-      "score": 78,
-      "status": "ok"
-    },
     {
       "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
       "score": 68,
@@ -399,12 +393,17 @@
       "status": "unverified"
     },
     {
-      "model": "nvidia/mistralai/mistral-large-4-1t-a52b",
+      "model": "nvidia/minimaxai/minimax-m3.1-flash",
       "score": 17,
       "status": "ok"
     },
     {
       "model": "nvidia/moonshotai/kimi-k3.1-pro",
+      "score": 17,
+      "status": "ok"
+    },
+    {
+      "model": "nvidia/nvidia/nemotron-3.5-bolt-e4b",
       "score": 17,
       "status": "ok"
     },
@@ -441,11 +440,6 @@
     },
     {
       "model": "kilo/nvidia/nemotron-3.5-super-vl:free",
-      "score": 16.2,
-      "status": "ok"
-    },
-    {
-      "model": "kilo/particle-ai/particle-1:free",
       "score": 16.2,
       "status": "ok"
     },
@@ -491,6 +485,12 @@
     },
     {
       "model": "ovh/qwen3-vl-30b-a3b",
+      "rpm": 2,
+      "score": 14.5,
+      "status": "ok"
+    },
+    {
+      "model": "ovh/Qwen3.5-9B",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
