@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-02T22:51:40.448Z",
+  "generated": "2026-12-04T02:05:46.420Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -80,8 +80,19 @@
         "maxTokens": 32768
       },
       {
-        "id": "recursive/flint-v1.0:free",
-        "name": "Recursive: Flint (free) (Kilo)",
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free) (Kilo)",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "contextWindow": 1048576,
+        "maxTokens": 65536
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free) (Kilo)",
         "reasoning": true,
         "input": [
           "text"
@@ -172,26 +183,6 @@
         "maxTokens": 16384
       },
       {
-        "id": "Olala-v1.0-summarise",
-        "name": "Olala-v1.0-summarise (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
-      },
-      {
-        "id": "qwen3-vl-30b-a3b",
-        "name": "qwen3-vl-30b-a3b (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
-      },
-      {
         "id": "Qwen3.5-397B-A17B",
         "name": "Qwen3.5-397B-A17B (OVH)",
         "reasoning": true,
@@ -201,16 +192,6 @@
         ],
         "contextWindow": 262144,
         "maxTokens": 32768
-      },
-      {
-        "id": "Qwen3.5-9B",
-        "name": "Qwen3.5-9B (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
       },
       {
         "id": "Qwen3.6-27B",
@@ -283,6 +264,11 @@
   },
   "pool": [
     {
+      "model": "nvidia/z-ai/glm-5.3-flash",
+      "score": 78,
+      "status": "ok"
+    },
+    {
       "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
       "score": 68,
       "status": "ok"
@@ -325,6 +311,11 @@
       "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
       "score": 45.2,
       "status": "unverified"
+    },
+    {
+      "model": "google/gemini-3.6-flash",
+      "score": 40.8,
+      "status": "ok"
     },
     {
       "model": "ovh/gpt-oss-120b",
@@ -398,7 +389,7 @@
       "status": "ok"
     },
     {
-      "model": "nvidia/moonshotai/kimi-k3.1-pro",
+      "model": "nvidia/mistralai/mistral-large-4-1t-a52b",
       "score": 17,
       "status": "ok"
     },
@@ -444,7 +435,12 @@
       "status": "ok"
     },
     {
-      "model": "kilo/recursive/flint-v1.0:free",
+      "model": "kilo/particle-ai/particle-1:free",
+      "score": 16.2,
+      "status": "ok"
+    },
+    {
+      "model": "kilo/recursive/flint-v1.1:free",
       "score": 16.2,
       "status": "ok"
     },
@@ -473,24 +469,6 @@
     },
     {
       "model": "ovh/Olala-v1.0-mini-7A1B",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/Olala-v1.0-summarise",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/qwen3-vl-30b-a3b",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/Qwen3.5-9B",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
