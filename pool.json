@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-04T02:05:46.420Z",
+  "generated": "2026-12-05T09:16:03.461Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -173,16 +173,6 @@
         "maxTokens": 16384
       },
       {
-        "id": "Olala-v1.0-mini-7A1B",
-        "name": "Olala-v1.0-mini-7A1B (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
-      },
-      {
         "id": "Qwen3.5-397B-A17B",
         "name": "Qwen3.5-397B-A17B (OVH)",
         "reasoning": true,
@@ -271,6 +261,11 @@
     {
       "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
       "score": 68,
+      "status": "ok"
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "score": 65.6,
       "status": "ok"
     },
     {
@@ -463,12 +458,6 @@
     },
     {
       "model": "ovh/Mistral-Small-3.2-24B-Instruct-2506",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/Olala-v1.0-mini-7A1B",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
