@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T09:16:03.461Z",
+  "generated": "2026-12-06T08:59:44.037Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -206,7 +206,19 @@
         "maxTokens": 32768
       }
     ],
-    "llm7": [],
+    "llm7": [
+      {
+        "id": "gemma4:31b",
+        "name": "gemma4:31b (LLM7)",
+        "reasoning": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "contextWindow": 256000,
+        "maxTokens": 32768
+      }
+    ],
     "ollama-cloud": [
       {
         "id": "gemma4:31b",
@@ -253,11 +265,6 @@
     ]
   },
   "pool": [
-    {
-      "model": "nvidia/z-ai/glm-5.3-flash",
-      "score": 78,
-      "status": "ok"
-    },
     {
       "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
       "score": 68,
@@ -364,6 +371,11 @@
       "status": "unverified"
     },
     {
+      "model": "llm7/gemma4:31b",
+      "score": 20.4,
+      "status": "ok"
+    },
+    {
       "model": "google/gemini-3.5-flash-lite",
       "score": 17.8,
       "status": "ok"
@@ -377,11 +389,6 @@
       "model": "openrouter/openrouter/free",
       "score": 17.3,
       "status": "unverified"
-    },
-    {
-      "model": "nvidia/minimaxai/minimax-m3.1-flash",
-      "score": 17,
-      "status": "ok"
     },
     {
       "model": "nvidia/mistralai/mistral-large-4-1t-a52b",
@@ -405,6 +412,11 @@
     },
     {
       "model": "nvidia/stepfun-ai/step-5-preview",
+      "score": 17,
+      "status": "ok"
+    },
+    {
+      "model": "nvidia/thinkingmachines/inkling-2-small",
       "score": 17,
       "status": "ok"
     },
