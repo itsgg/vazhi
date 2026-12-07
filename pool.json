@@ -1,22 +1,12 @@
 {
   "version": 1,
-  "generated": "2026-12-06T08:59:44.037Z",
+  "generated": "2026-12-07T09:58:35.450Z",
   "sharedLimits": [
     "kilo",
     "llm7"
   ],
   "models": {
     "kilo": [
-      {
-        "id": "baidu/ernie-5.5-flash-preview:free",
-        "name": "Baidu: ERNIE-5.5-Flash-Preview (free) (Kilo)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 1024000,
-        "maxTokens": 65536
-      },
       {
         "id": "kilo-auto/free",
         "name": "Auto Free (Kilo)",
@@ -173,6 +163,36 @@
         "maxTokens": 16384
       },
       {
+        "id": "Olala-v1.0-mini-7A1B",
+        "name": "Olala-v1.0-mini-7A1B (OVH)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 131072,
+        "maxTokens": 16384
+      },
+      {
+        "id": "Olala-v1.0-summarise",
+        "name": "Olala-v1.0-summarise (OVH)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 131072,
+        "maxTokens": 16384
+      },
+      {
+        "id": "qwen3-vl-30b-a3b",
+        "name": "qwen3-vl-30b-a3b (OVH)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 131072,
+        "maxTokens": 16384
+      },
+      {
         "id": "Qwen3.5-397B-A17B",
         "name": "Qwen3.5-397B-A17B (OVH)",
         "reasoning": true,
@@ -271,11 +291,6 @@
       "status": "ok"
     },
     {
-      "model": "google/gemini-3.8-flash",
-      "score": 65.6,
-      "status": "ok"
-    },
-    {
       "model": "kilo/nvidia/nemotron-3-ultra-550b-a55b:free",
       "score": 64.6,
       "status": "ok"
@@ -315,14 +330,14 @@
       "status": "unverified"
     },
     {
-      "model": "google/gemini-3.6-flash",
-      "score": 40.8,
-      "status": "ok"
-    },
-    {
       "model": "ovh/gpt-oss-120b",
       "rpm": 2,
       "score": 31.5,
+      "status": "ok"
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "score": 29.6,
       "status": "ok"
     },
     {
@@ -351,6 +366,16 @@
       "status": "ok"
     },
     {
+      "model": "kilo/openrouter/free",
+      "score": 24.7,
+      "status": "ok"
+    },
+    {
+      "model": "google/gemini-3.6-flash",
+      "score": 24.5,
+      "status": "ok"
+    },
+    {
       "model": "openrouter/google/gemma-4-31b-it:free",
       "score": 22.6,
       "status": "unverified"
@@ -358,11 +383,6 @@
     {
       "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
       "score": 22.5,
-      "status": "ok"
-    },
-    {
-      "model": "kilo/openrouter/free",
-      "score": 21.4,
       "status": "ok"
     },
     {
@@ -376,11 +396,6 @@
       "status": "ok"
     },
     {
-      "model": "google/gemini-3.5-flash-lite",
-      "score": 17.8,
-      "status": "ok"
-    },
-    {
       "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
       "score": 17.3,
       "status": "unverified"
@@ -389,11 +404,6 @@
       "model": "openrouter/openrouter/free",
       "score": 17.3,
       "status": "unverified"
-    },
-    {
-      "model": "nvidia/mistralai/mistral-large-4-1t-a52b",
-      "score": 17,
-      "status": "ok"
     },
     {
       "model": "nvidia/nvidia/nemotron-3.5-bolt-e4b",
@@ -424,11 +434,6 @@
       "model": "ovh/gpt-oss-20b",
       "rpm": 2,
       "score": 17,
-      "status": "ok"
-    },
-    {
-      "model": "kilo/baidu/ernie-5.5-flash-preview:free",
-      "score": 16.2,
       "status": "ok"
     },
     {
@@ -470,6 +475,24 @@
     },
     {
       "model": "ovh/Mistral-Small-3.2-24B-Instruct-2506",
+      "rpm": 2,
+      "score": 14.5,
+      "status": "ok"
+    },
+    {
+      "model": "ovh/Olala-v1.0-mini-7A1B",
+      "rpm": 2,
+      "score": 14.5,
+      "status": "ok"
+    },
+    {
+      "model": "ovh/Olala-v1.0-summarise",
+      "rpm": 2,
+      "score": 14.5,
+      "status": "ok"
+    },
+    {
+      "model": "ovh/qwen3-vl-30b-a3b",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
