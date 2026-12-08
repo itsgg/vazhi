@@ -1,12 +1,23 @@
 {
   "version": 1,
-  "generated": "2026-12-07T09:58:35.450Z",
+  "generated": "2026-12-08T11:57:01.213Z",
   "sharedLimits": [
     "kilo",
     "llm7"
   ],
   "models": {
     "kilo": [
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "name": "Google: Gemma 4 31B (free) (Kilo)",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "contextWindow": 262144,
+        "maxTokens": 32768
+      },
       {
         "id": "kilo-auto/free",
         "name": "Auto Free (Kilo)",
@@ -204,6 +215,16 @@
         "maxTokens": 32768
       },
       {
+        "id": "Qwen3.5-9B",
+        "name": "Qwen3.5-9B (OVH)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 131072,
+        "maxTokens": 16384
+      },
+      {
         "id": "Qwen3.6-27B",
         "name": "Qwen3.6-27B (OVH)",
         "reasoning": true,
@@ -336,6 +357,11 @@
       "status": "ok"
     },
     {
+      "model": "kilo/google/gemma-4-31b-it:free",
+      "score": 30.7,
+      "status": "unverified"
+    },
+    {
       "model": "google/gemini-3.5-flash-lite",
       "score": 29.6,
       "status": "ok"
@@ -421,16 +447,6 @@
       "status": "ok"
     },
     {
-      "model": "nvidia/stepfun-ai/step-5-preview",
-      "score": 17,
-      "status": "ok"
-    },
-    {
-      "model": "nvidia/thinkingmachines/inkling-2-small",
-      "score": 17,
-      "status": "ok"
-    },
-    {
       "model": "ovh/gpt-oss-20b",
       "rpm": 2,
       "score": 17,
@@ -493,6 +509,12 @@
     },
     {
       "model": "ovh/qwen3-vl-30b-a3b",
+      "rpm": 2,
+      "score": 14.5,
+      "status": "ok"
+    },
+    {
+      "model": "ovh/Qwen3.5-9B",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
