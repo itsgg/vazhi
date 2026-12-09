@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-08T11:57:01.213Z",
+  "generated": "2026-12-09T12:58:16.265Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -37,6 +37,17 @@
         ],
         "contextWindow": 262144,
         "maxTokens": 8192
+      },
+      {
+        "id": "meta/muse-ember-1.1:free",
+        "name": "Meta: Muse Ember 1.1 (free) (Kilo)",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "contextWindow": 1048576,
+        "maxTokens": 65536
       },
       {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -194,16 +205,6 @@
         "maxTokens": 16384
       },
       {
-        "id": "qwen3-vl-30b-a3b",
-        "name": "qwen3-vl-30b-a3b (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
-      },
-      {
         "id": "Qwen3.5-397B-A17B",
         "name": "Qwen3.5-397B-A17B (OVH)",
         "reasoning": true,
@@ -213,16 +214,6 @@
         ],
         "contextWindow": 262144,
         "maxTokens": 32768
-      },
-      {
-        "id": "Qwen3.5-9B",
-        "name": "Qwen3.5-9B (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
       },
       {
         "id": "Qwen3.6-27B",
@@ -447,6 +438,11 @@
       "status": "ok"
     },
     {
+      "model": "nvidia/thinkingmachines/inkling-2-small",
+      "score": 17,
+      "status": "ok"
+    },
+    {
       "model": "ovh/gpt-oss-20b",
       "rpm": 2,
       "score": 17,
@@ -454,6 +450,11 @@
     },
     {
       "model": "kilo/liquid/lfm-3-1.7b:free",
+      "score": 16.2,
+      "status": "ok"
+    },
+    {
+      "model": "kilo/meta/muse-ember-1.1:free",
       "score": 16.2,
       "status": "ok"
     },
@@ -503,18 +504,6 @@
     },
     {
       "model": "ovh/Olala-v1.0-summarise",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/qwen3-vl-30b-a3b",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/Qwen3.5-9B",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
