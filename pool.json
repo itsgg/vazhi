@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-09T12:58:16.265Z",
+  "generated": "2026-12-10T15:29:31.010Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -92,27 +92,6 @@
         "maxTokens": 32768
       },
       {
-        "id": "particle-ai/particle-1:free",
-        "name": "Particle AI: Particle-1 (free) (Kilo)",
-        "reasoning": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "contextWindow": 1048576,
-        "maxTokens": 65536
-      },
-      {
-        "id": "recursive/flint-v1.1:free",
-        "name": "Recursive: Flint 1.1 (free) (Kilo)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 262144,
-        "maxTokens": 65536
-      },
-      {
         "id": "scaledown/toolcall:free",
         "name": "ScaleDown: Toolcall (free) (Kilo)",
         "reasoning": false,
@@ -197,6 +176,16 @@
       {
         "id": "Olala-v1.0-summarise",
         "name": "Olala-v1.0-summarise (OVH)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 131072,
+        "maxTokens": 16384
+      },
+      {
+        "id": "qwen3-vl-30b-a3b",
+        "name": "qwen3-vl-30b-a3b (OVH)",
         "reasoning": true,
         "input": [
           "text"
@@ -388,11 +377,6 @@
       "status": "ok"
     },
     {
-      "model": "google/gemini-3.6-flash",
-      "score": 24.5,
-      "status": "ok"
-    },
-    {
       "model": "openrouter/google/gemma-4-31b-it:free",
       "score": 22.6,
       "status": "unverified"
@@ -421,6 +405,16 @@
       "model": "openrouter/openrouter/free",
       "score": 17.3,
       "status": "unverified"
+    },
+    {
+      "model": "nvidia/minimaxai/minimax-m3.1-flash",
+      "score": 17,
+      "status": "ok"
+    },
+    {
+      "model": "nvidia/mistralai/mistral-large-4-1t-a52b",
+      "score": 17,
+      "status": "ok"
     },
     {
       "model": "nvidia/nvidia/nemotron-3.5-bolt-e4b",
@@ -464,16 +458,6 @@
       "status": "ok"
     },
     {
-      "model": "kilo/particle-ai/particle-1:free",
-      "score": 16.2,
-      "status": "ok"
-    },
-    {
-      "model": "kilo/recursive/flint-v1.1:free",
-      "score": 16.2,
-      "status": "ok"
-    },
-    {
       "model": "kilo/scaledown/toolcall:free",
       "score": 16.2,
       "status": "ok"
@@ -504,6 +488,12 @@
     },
     {
       "model": "ovh/Olala-v1.0-summarise",
+      "rpm": 2,
+      "score": 14.5,
+      "status": "ok"
+    },
+    {
+      "model": "ovh/qwen3-vl-30b-a3b",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
