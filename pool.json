@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-11T16:35:36.296Z",
+  "generated": "2026-12-12T15:41:53.997Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -71,6 +71,16 @@
         "maxTokens": 32768
       },
       {
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free) (Kilo)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 262144,
+        "maxTokens": 65536
+      },
+      {
         "id": "scaledown/toolcall:free",
         "name": "ScaleDown: Toolcall (free) (Kilo)",
         "reasoning": false,
@@ -125,26 +135,6 @@
       {
         "id": "laguna-xs-2.1",
         "name": "laguna-xs-2.1 (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
-      },
-      {
-        "id": "Mistral-Small-3.2-24B-Instruct-2506",
-        "name": "Mistral-Small-3.2-24B-Instruct-2506 (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
-      },
-      {
-        "id": "Olala-v1.0-mini-7A1B",
-        "name": "Olala-v1.0-mini-7A1B (OVH)",
         "reasoning": true,
         "input": [
           "text"
@@ -245,6 +235,11 @@
     ]
   },
   "pool": [
+    {
+      "model": "nvidia/z-ai/glm-5.3-flash",
+      "score": 78,
+      "status": "ok"
+    },
     {
       "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
       "score": 68,
@@ -376,7 +371,7 @@
       "status": "ok"
     },
     {
-      "model": "nvidia/mistralai/mistral-large-4-1t-a52b",
+      "model": "nvidia/moonshotai/kimi-k3.1-pro",
       "score": 17,
       "status": "ok"
     },
@@ -427,6 +422,11 @@
       "status": "ok"
     },
     {
+      "model": "kilo/recursive/flint-v1.1:free",
+      "score": 16.2,
+      "status": "ok"
+    },
+    {
       "model": "kilo/scaledown/toolcall:free",
       "score": 16.2,
       "status": "ok"
@@ -439,18 +439,6 @@
     },
     {
       "model": "ovh/laguna-xs-2.1",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/Mistral-Small-3.2-24B-Instruct-2506",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/Olala-v1.0-mini-7A1B",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
