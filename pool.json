@@ -1,33 +1,12 @@
 {
   "version": 1,
-  "generated": "2026-12-12T15:41:53.997Z",
+  "generated": "2026-12-13T14:34:54.461Z",
   "sharedLimits": [
     "kilo",
     "llm7"
   ],
   "models": {
     "kilo": [
-      {
-        "id": "kilo-auto/free",
-        "name": "Auto Free (Kilo)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 256000,
-        "maxTokens": 32768
-      },
-      {
-        "id": "meta/muse-ember-1.1:free",
-        "name": "Meta: Muse Ember 1.1 (free) (Kilo)",
-        "reasoning": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "contextWindow": 1048576,
-        "maxTokens": 65536
-      },
       {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "name": "NVIDIA: Nemotron 3 Ultra (free) (Kilo)",
@@ -135,6 +114,26 @@
       {
         "id": "laguna-xs-2.1",
         "name": "laguna-xs-2.1 (OVH)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 131072,
+        "maxTokens": 16384
+      },
+      {
+        "id": "Mistral-Small-3.2-24B-Instruct-2506",
+        "name": "Mistral-Small-3.2-24B-Instruct-2506 (OVH)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 131072,
+        "maxTokens": 16384
+      },
+      {
+        "id": "Olala-v1.0-mini-7A1B",
+        "name": "Olala-v1.0-mini-7A1B (OVH)",
         "reasoning": true,
         "input": [
           "text"
@@ -316,11 +315,6 @@
       "status": "unverified"
     },
     {
-      "model": "kilo/kilo-auto/free",
-      "score": 24.7,
-      "status": "ok"
-    },
-    {
       "model": "kilo/nvidia/nemotron-3.5-lightning:free",
       "score": 24.7,
       "status": "ok"
@@ -371,6 +365,11 @@
       "status": "ok"
     },
     {
+      "model": "nvidia/mistralai/mistral-large-4-1t-a52b",
+      "score": 17,
+      "status": "ok"
+    },
+    {
       "model": "nvidia/moonshotai/kimi-k3.1-pro",
       "score": 17,
       "status": "ok"
@@ -401,19 +400,9 @@
       "status": "ok"
     },
     {
-      "model": "nvidia/thinkingmachines/inkling-2-small",
-      "score": 17,
-      "status": "ok"
-    },
-    {
       "model": "ovh/gpt-oss-20b",
       "rpm": 2,
       "score": 17,
-      "status": "ok"
-    },
-    {
-      "model": "kilo/meta/muse-ember-1.1:free",
-      "score": 16.2,
       "status": "ok"
     },
     {
@@ -439,6 +428,18 @@
     },
     {
       "model": "ovh/laguna-xs-2.1",
+      "rpm": 2,
+      "score": 14.5,
+      "status": "ok"
+    },
+    {
+      "model": "ovh/Mistral-Small-3.2-24B-Instruct-2506",
+      "rpm": 2,
+      "score": 14.5,
+      "status": "ok"
+    },
+    {
+      "model": "ovh/Olala-v1.0-mini-7A1B",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
