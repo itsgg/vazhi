@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-14T15:53:01.802Z",
+  "generated": "2026-12-15T20:27:29.960Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -57,6 +57,37 @@
           "image"
         ],
         "contextWindow": 1000000,
+        "maxTokens": 65536
+      },
+      {
+        "id": "openrouter/free",
+        "name": "OpenRouter Free Models Router (Kilo)",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "contextWindow": 200000,
+        "maxTokens": 32768
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free) (Kilo)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 262144,
+        "maxTokens": 65536
+      },
+      {
+        "id": "scaledown/toolcall-fast:free",
+        "name": "ScaleDown: Toolcall Fast (free) (Kilo)",
+        "reasoning": false,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 100000,
         "maxTokens": 65536
       },
       {
@@ -350,6 +381,11 @@
       "status": "ok"
     },
     {
+      "model": "kilo/openrouter/free",
+      "score": 24.7,
+      "status": "ok"
+    },
+    {
       "model": "google/gemini-3.6-flash",
       "score": 24.5,
       "status": "ok"
@@ -385,27 +421,12 @@
       "status": "unverified"
     },
     {
-      "model": "nvidia/minimaxai/minimax-m3.1-flash",
-      "score": 17,
-      "status": "ok"
-    },
-    {
-      "model": "nvidia/mistralai/mistral-large-4-1t-a52b",
-      "score": 17,
-      "status": "ok"
-    },
-    {
       "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
       "score": 17,
       "status": "ok"
     },
     {
       "model": "nvidia/poolside/laguna-xs-2.1",
-      "score": 17,
-      "status": "ok"
-    },
-    {
-      "model": "nvidia/stepfun-ai/step-5-preview",
       "score": 17,
       "status": "ok"
     },
@@ -427,6 +448,16 @@
     },
     {
       "model": "kilo/nvidia/nemotron-3.5-super-vl:free",
+      "score": 16.2,
+      "status": "ok"
+    },
+    {
+      "model": "kilo/recursive/flint-v1.1:free",
+      "score": 16.2,
+      "status": "ok"
+    },
+    {
+      "model": "kilo/scaledown/toolcall-fast:free",
       "score": 16.2,
       "status": "ok"
     },
