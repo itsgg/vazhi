@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-15T20:27:29.960Z",
+  "generated": "2026-12-16T12:34:46.154Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -16,17 +16,6 @@
         ],
         "contextWindow": 256000,
         "maxTokens": 32768
-      },
-      {
-        "id": "meta/muse-ember-1.1:free",
-        "name": "Meta: Muse Ember 1.1 (free) (Kilo)",
-        "reasoning": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "contextWindow": 1048576,
-        "maxTokens": 65536
       },
       {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -204,16 +193,6 @@
         "maxTokens": 32768
       },
       {
-        "id": "Qwen3.5-9B",
-        "name": "Qwen3.5-9B (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
-      },
-      {
         "id": "Qwen3.6-27B",
         "name": "Qwen3.6-27B (OVH)",
         "reasoning": true,
@@ -298,6 +277,11 @@
     {
       "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
       "score": 68,
+      "status": "ok"
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "score": 65.6,
       "status": "ok"
     },
     {
@@ -431,6 +415,11 @@
       "status": "ok"
     },
     {
+      "model": "nvidia/qwen/qwen4-35b-a3b",
+      "score": 17,
+      "status": "ok"
+    },
+    {
       "model": "nvidia/thinkingmachines/inkling-2-mini",
       "score": 17,
       "status": "ok"
@@ -439,11 +428,6 @@
       "model": "ovh/gpt-oss-20b",
       "rpm": 2,
       "score": 17,
-      "status": "ok"
-    },
-    {
-      "model": "kilo/meta/muse-ember-1.1:free",
-      "score": 16.2,
       "status": "ok"
     },
     {
@@ -498,12 +482,6 @@
     },
     {
       "model": "ovh/qwen3-vl-30b-a3b",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/Qwen3.5-9B",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
