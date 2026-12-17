@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T12:34:46.154Z",
+  "generated": "2026-12-17T07:25:17.376Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -154,26 +154,6 @@
       {
         "id": "Olala-v1.0-mini-7A1B",
         "name": "Olala-v1.0-mini-7A1B (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
-      },
-      {
-        "id": "Olala-v1.0-summarise",
-        "name": "Olala-v1.0-summarise (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
-      },
-      {
-        "id": "qwen3-vl-30b-a3b",
-        "name": "qwen3-vl-30b-a3b (OVH)",
         "reasoning": true,
         "input": [
           "text"
@@ -405,6 +385,16 @@
       "status": "unverified"
     },
     {
+      "model": "nvidia/minimaxai/minimax-m3.1-flash",
+      "score": 17,
+      "status": "ok"
+    },
+    {
+      "model": "nvidia/nvidia/nemotron-3.5-bolt-e4b",
+      "score": 17,
+      "status": "ok"
+    },
+    {
       "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
       "score": 17,
       "status": "ok"
@@ -470,18 +460,6 @@
     },
     {
       "model": "ovh/Olala-v1.0-mini-7A1B",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/Olala-v1.0-summarise",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/qwen3-vl-30b-a3b",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
