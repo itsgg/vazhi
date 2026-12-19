@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T06:47:40.333Z",
+  "generated": "2026-12-19T06:31:12.732Z",
   "sharedLimits": [
     "kilo",
     "llm7"
@@ -16,6 +16,16 @@
         ],
         "contextWindow": 256000,
         "maxTokens": 32768
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free",
+        "name": "LiquidAI: LFM3-1.7B (free) (Kilo)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 262144,
+        "maxTokens": 8192
       },
       {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -58,6 +68,16 @@
         ],
         "contextWindow": 200000,
         "maxTokens": 32768
+      },
+      {
+        "id": "prime-intellect/intellect-4:free",
+        "name": "Prime Intellect: INTELLECT-4 (free) (Kilo)",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "contextWindow": 1048576,
+        "maxTokens": 65536
       },
       {
         "id": "recursive/flint-v1.1:free",
@@ -144,16 +164,6 @@
       {
         "id": "Mistral-Small-3.2-24B-Instruct-2506",
         "name": "Mistral-Small-3.2-24B-Instruct-2506 (OVH)",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "contextWindow": 131072,
-        "maxTokens": 16384
-      },
-      {
-        "id": "Olala-v1.0-mini-7A1B",
-        "name": "Olala-v1.0-mini-7A1B (OVH)",
         "reasoning": true,
         "input": [
           "text"
@@ -380,11 +390,6 @@
       "status": "unverified"
     },
     {
-      "model": "nvidia/minimaxai/minimax-m3.1-flash",
-      "score": 17,
-      "status": "ok"
-    },
-    {
       "model": "nvidia/nvidia/nemotron-3.5-bolt-e4b",
       "score": 17,
       "status": "ok"
@@ -416,7 +421,17 @@
       "status": "ok"
     },
     {
+      "model": "kilo/liquid/lfm-3-1.7b:free",
+      "score": 16.2,
+      "status": "ok"
+    },
+    {
       "model": "kilo/nvidia/nemotron-3.5-super-vl:free",
+      "score": 16.2,
+      "status": "ok"
+    },
+    {
+      "model": "kilo/prime-intellect/intellect-4:free",
       "score": 16.2,
       "status": "ok"
     },
@@ -449,12 +464,6 @@
     },
     {
       "model": "ovh/Mistral-Small-3.2-24B-Instruct-2506",
-      "rpm": 2,
-      "score": 14.5,
-      "status": "ok"
-    },
-    {
-      "model": "ovh/Olala-v1.0-mini-7A1B",
       "rpm": 2,
       "score": 14.5,
       "status": "ok"
