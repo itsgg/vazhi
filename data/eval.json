@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-13T17:03:20Z",
+  "generated": "2026-12-20T09:08:13Z",
   "models": {
     "google/gemini-3.5-flash-lite": {
-      "at": "2026-12-13T17:03:20Z",
+      "at": "2026-12-20T09:08:13Z",
       "passed": 3,
       "tasks": {
         "bugfix": {
           "detail": "OK",
           "pass": true,
           "requests": 9,
-          "secs": 78.4
+          "secs": 82.0
         },
         "logs": {
           "detail": "got='search' want='search'",
           "pass": true,
-          "requests": 5,
-          "secs": 5.1
+          "requests": 8,
+          "secs": 11.6
         },
         "refactor": {
           "detail": "out='TOTAL 97.20' sig='KEYWORD_ONLY' leftover=False",
           "pass": true,
-          "requests": 28,
-          "secs": 127.5
+          "requests": 22,
+          "secs": 109.8
         }
       },
       "total": 3
@@ -96,26 +96,26 @@
       "total": 3
     },
     "kilo/kilo-auto/free": {
-      "at": "2026-12-06T11:16:47Z",
+      "at": "2026-12-20T09:08:13Z",
       "passed": 3,
       "tasks": {
         "bugfix": {
           "detail": "OK",
           "pass": true,
           "requests": 5,
-          "secs": 15.3
+          "secs": 21.0
         },
         "logs": {
           "detail": "got='search' want='search'",
           "pass": true,
-          "requests": 7,
-          "secs": 7.5
+          "requests": 4,
+          "secs": 6.1
         },
         "refactor": {
           "detail": "out='TOTAL 97.20' sig='KEYWORD_ONLY' leftover=False",
           "pass": true,
           "requests": 6,
-          "secs": 10.5
+          "secs": 17.1
         }
       },
       "total": 3
@@ -146,26 +146,26 @@
       "total": 3
     },
     "kilo/nvidia/nemotron-3.5-lightning:free": {
-      "at": "2026-11-08T09:45:59Z",
-      "passed": 2,
+      "at": "2026-12-20T09:08:13Z",
+      "passed": 1,
       "tasks": {
         "bugfix": {
           "detail": "OK",
           "pass": true,
-          "requests": 7,
-          "secs": 83.7
+          "requests": 17,
+          "secs": 113.1
         },
         "logs": {
           "detail": "got='' want='search'",
           "pass": false,
-          "requests": 13,
-          "secs": 21.5
+          "requests": 34,
+          "secs": 125.1
         },
         "refactor": {
-          "detail": "out='TOTAL 97.20' sig='KEYWORD_ONLY' leftover=False",
-          "pass": true,
-          "requests": 9,
-          "secs": 23.6
+          "detail": "out='TOTAL 97.20' sig='POSITIONAL_OR_KEYWORD' leftover=False",
+          "pass": false,
+          "requests": 12,
+          "secs": 39.8
         }
       },
       "total": 3
@@ -290,53 +290,53 @@
       "total": 2
     },
     "ovh/DeepSeek-V4.1-Flash-1017": {
-      "at": "2026-12-13T17:03:20Z",
+      "at": "2026-12-20T09:08:13Z",
       "passed": 0,
       "tasks": {
         "bugfix": {
           "detail": "FAILED (failures=6)",
           "pass": false,
           "requests": 22,
-          "secs": 256.3
+          "secs": 255.8
         }
       },
       "total": 1
     },
     "ovh/Qwen3.5-397B-A17B": {
-      "at": "2026-12-13T17:03:20Z",
+      "at": "2026-12-20T09:08:13Z",
       "passed": 0,
       "tasks": {
         "bugfix": {
           "detail": "FAILED (failures=6)",
           "pass": false,
           "requests": 22,
-          "secs": 256.3
+          "secs": 255.8
         }
       },
       "total": 1
     },
     "ovh/Qwen3.6-27B": {
-      "at": "2026-12-13T17:03:20Z",
+      "at": "2026-12-20T09:08:13Z",
       "passed": 0,
       "tasks": {
         "bugfix": {
           "detail": "FAILED (failures=6)",
           "pass": false,
           "requests": 22,
-          "secs": 254.0
+          "secs": 254.7
         }
       },
       "total": 1
     },
     "ovh/Qwen3.8-27B": {
-      "at": "2026-12-13T17:03:20Z",
+      "at": "2026-12-20T09:08:13Z",
       "passed": 0,
       "tasks": {
         "bugfix": {
           "detail": "FAILED (failures=6)",
           "pass": false,
           "requests": 22,
-          "secs": 256.3
+          "secs": 255.8
         }
       },
       "total": 1
